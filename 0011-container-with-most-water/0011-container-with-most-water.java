@@ -1,21 +1,26 @@
+//Time Complexity - O(n)
+//Space Complexity - O(1)
+//Converging Two pointers
 class Solution {
     public int maxArea(int[] height) {
-        int best = 0;
-        int left = 0;
-        int right = height.length-1;
+        int i = 0;
+        int j = height.length-1;
 
-        for(int i=0;i<height.length;i++){
-            int cap = (right-left) * Math.min(height[left],height[right]);
-            if(cap>best){
-                best = cap;
+        int result = Integer.MIN_VALUE;
+
+        while(i<j){
+            int min = Math.min(height[i],height[j]);
+            int water = min * (j-i);
+            if(water>result){
+                result = water;
             }
-            if(height[left]<height[right]){
-                left++;
+            if(height[i]<height[j]){
+                i++;
             }
-            else if(height[left]>=height[right]){
-                right--;
+            else if(height[i]>=height[j]){
+                j--;
             }
         }
-        return best;
+        return result;
     }
 }
