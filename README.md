@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0292-nim-game](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/0292-nim-game) |
 | [0367-valid-perfect-square](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/0441-arranging-coins) |
+| [0633-sum-of-square-numbers](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/0633-sum-of-square-numbers) |
 | [1137-n-th-tribonacci-number](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/1137-n-th-tribonacci-number) |
 | [1201-ugly-number-iii](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/1201-ugly-number-iii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/0441-arranging-coins) |
+| [0633-sum-of-square-numbers](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/0633-sum-of-square-numbers) |
 | [0704-binary-search](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/0875-koko-eating-bananas) |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/0392-is-subsequence) |
+| [0633-sum-of-square-numbers](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/0633-sum-of-square-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
