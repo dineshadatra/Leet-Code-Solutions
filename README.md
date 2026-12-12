@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3921-score-validator](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/3921-score-validator) |
 | [3925-concatenate-array-with-reverse](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/3925-concatenate-array-with-reverse) |
 | [3978-unique-middle-element](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/3978-unique-middle-element) |
+| [4014-minimum-total-price-after-applying-discounts](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/4014-minimum-total-price-after-applying-discounts) |
 | [4020-elevator-requests-i](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/4020-elevator-requests-i) |
 ## Ternary Search
 |  |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [4014-minimum-total-price-after-applying-discounts](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## String
 |  |
 | ------- |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [4014-minimum-total-price-after-applying-discounts](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Hash Table
 |  |
 | ------- |
@@ -291,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/0011-container-with-most-water) |
+| [4014-minimum-total-price-after-applying-discounts](https://github.com/dineshadatra/Leet-Code-Solutions/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
