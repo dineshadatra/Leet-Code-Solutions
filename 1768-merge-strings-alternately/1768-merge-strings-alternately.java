@@ -1,3 +1,5 @@
+//Time Complexity - O(n)
+//Space Complexity - O(n)
 class Solution {
     public String mergeAlternately(String word1, String word2) {
         int i = 0;
