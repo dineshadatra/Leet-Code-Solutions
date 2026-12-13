@@ -1,3 +1,5 @@
+//Time Complexity - O(n)
+//Space Complexity - O(n)
 class Solution {
     public String replaceDigits(String s) {
         StringBuilder sb = new StringBuilder();
