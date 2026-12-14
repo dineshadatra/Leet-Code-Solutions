@@ -1,11 +1,9 @@
-//Time Complexity - O(n^2)
-//Space Complexity - O(1)+Sort
 class Solution {
     public List<List<Integer>> threeSum(int[] nums) {
         List<List<Integer>> result = new ArrayList<>();
         Arrays.sort(nums);
 
-        for(int i = 0;i<nums.length;i++){
+        for(int i=0;i<nums.length;i++){
             if(i>0 && nums[i]==nums[i-1]){
                 continue;
             }
