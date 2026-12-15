@@ -15,7 +15,7 @@ class Solution {
         }
         int pivot = start;
         if(pivot == 0 || target<nums[0]){
-            return BS(nums,0,nums.length-1,target);
+            return BS(nums,pivot,nums.length-1,target);
         }
         else{
             return BS(nums,0,pivot-1,target);
