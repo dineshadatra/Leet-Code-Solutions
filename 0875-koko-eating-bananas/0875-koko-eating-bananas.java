@@ -1,3 +1,5 @@
+//Time Complexity - O(n log(max number))
+//Space Complexity - O(1)
 class Solution {
     public int minEatingSpeed(int[] piles, int h) {
         int max = piles[0];
